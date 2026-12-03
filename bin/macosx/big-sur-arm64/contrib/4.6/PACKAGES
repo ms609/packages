@@ -6,8 +6,8 @@ LinkingTo: Rcpp
 Suggests: highs, knitr, Matrix, quarto, rprojroot, spelling, testthat
         (>= 3.0.0)
 License: GPL (>= 3)
-MD5sum: dec3e85b4508cb1c33c87c85e04cb26f
-Built: R 4.6.2; aarch64-apple-darwin23; 2026-12-02 03:02:45 UTC; unix
+MD5sum: 0f8fad6037552670f02e738f12ec2d6f
+Built: R 4.6.2; aarch64-apple-darwin23; 2026-12-03 07:47:33 UTC; unix
 RemoteType: github
 RemoteSha: 38a300ed7090f066a0a071cb876e7a295017258e
 File: Coreset_1.0.0.9004.tgz
